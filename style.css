@@ -89,3 +89,49 @@ body{
 .btn:hover {
     opacity: 0.85;
 }
+.about-card {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 32px;
+    padding: 32px;
+    background-color: #f8fafc;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(17, 24, 39, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(17, 24, 39, 0.25);
+}
+
+.about-facts {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+    background-color: #111827;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 16px;
+}
+
+.about-facts span {
+    display: block;
+    color: #fbbf24;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.section h2{
+    text-align: center;
+    font-size: 28px;
+    color:#111827 ;
+    
+}
+.about-text p {
+    font-size: ;
+}
