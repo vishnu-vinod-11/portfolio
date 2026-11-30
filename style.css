@@ -133,5 +133,130 @@ body{
     
 }
 .about-text p {
-    font-size: ;
+    font-size:20px;
+    font-weight: 900;
+    color: rgb(13, 60, 60);
+}
+.timeline {
+    list-style: none;
+    margin-top: 24px;
+    padding-left: 28px;
+    border-left: 3px solid #111827;
+}
+
+.timeline li {
+    position: relative;
+    margin-bottom: 32px;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: -40px;
+    top: 4px;
+    width: 14px;
+    height: 14px;
+    background-color: #fbbf24;
+    border: 3px solid #111827;
+    border-radius: 50%;
+}
+
+.timeline-next::before {
+    background-color: transparent;
+}
+
+.timeline-date {
+    color: rgb(13, 60, 60);
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.timeline h3 {
+    margin: 4px 0;
+}
+
+.roles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.role-card {
+    padding: 24px;
+    background-color: #111827;
+    color: white;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.role-card:hover {
+    transform: translateY(-6px);
+}
+
+.role-card h3 {
+    color: #fbbf24;
+    margin-bottom: 8px;
+}
+
+.role-future {
+    background-color: transparent;
+    color: #111827;
+    border: 2px dashed #111827;
+}
+
+.role-future h3 {
+    color: rgb(13, 60, 60);
+}
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.skill-card {
+    padding: 24px;
+    background-color: #f8fafc;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(17, 24, 39, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(17, 24, 39, 0.25);
+}
+
+.skill-card h3 {
+    font-size: 20px;
+    margin-bottom: 14px;
+    color: #111827;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 10px;
+}
+
+.tags li {
+    padding: 8px 16px;
+    background-color: #111827;
+    color: white;
+    font-weight: 600;
+    border-radius: 999px;
+}
+
+.tags-learning li {
+    background-color: transparent;
+    color: #111827;
+    border: 2px dashed #111827;
+}
+
+.tags-interest li {
+    background-color: #fbbf24;
+    color: #111827;
 }
