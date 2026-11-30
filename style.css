@@ -260,3 +260,67 @@ body{
     background-color: #fbbf24;
     color: #111827;
 }
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    background-color: #f8fafc;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(17, 24, 39, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(17, 24, 39, 0.25);
+}
+
+.project-card h3 {
+    margin: 12px 0 8px;
+    color: #111827;
+}
+
+.status {
+    align-self: flex-start;
+    padding: 4px 12px;
+    border: 2px dashed #111827;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.status-built {
+    background-color: #fbbf24;
+    border: 2px solid #fbbf24;
+}
+
+.project-planned {
+    background-color: transparent;
+    border: 2px dashed #111827;
+    box-shadow: none;
+}
+
+.project-stack {
+    margin-top: auto;
+    padding-top: 12px;
+    font-weight: 700;
+    color: rgb(13, 60, 60);
+}
+
+.project-links {
+    display: flex;
+    gap: 16px;
+    margin-top: 12px;
+}
+
+.project-links a {
+    color: rgb(70, 70, 194);
+    font-weight: 700;
+}
