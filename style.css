@@ -45,3 +45,47 @@ body{
 .nav-links :hover{
     color:rgb(13, 60, 60) ;
 }
+.hero {
+    margin: 93px;
+    padding: 67px 38px;
+    background-color: #111827;
+    border-radius: 35px;
+}
+
+.hero-label {
+    color: #fbbf24;
+    font-size: 18px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 48px;
+    line-height: 1.15;
+    margin-bottom: 8px;
+}
+
+.hero-text {
+    color: #cbd5e1;
+    font-size: 20px;
+    margin-bottom: 24px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #fbbf24;
+    color: #111827;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: opacity 0.3s ease;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
